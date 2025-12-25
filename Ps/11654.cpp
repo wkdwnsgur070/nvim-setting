@@ -1,0 +1,15 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+  cin.tie(0);
+  ios::sync_with_stdio(false);
+
+  char n;
+  cin >> n;
+
+  cout << int(n) << "\n";
+
+  return 0;
+}
